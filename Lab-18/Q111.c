@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main() {
+    int n,k,arr[100];
+    printf("Enter size: "); scanf("%d",&n);
+    printf("Enter elements: ");
+    for(int i=0;i<n;i++) scanf("%d",&arr[i]);
+    printf("Enter k: "); scanf("%d",&k);
+    printf("First negatives: ");
+    for(int i=0;i<=n-k;i++) {
+        int found=0;
+        for(int j=i;j<i+k;j++) {
+            if(arr[j]<0) { printf("%d ",arr[j]); found=1; break; }
+        }
+        if(!found) printf("0 ");
+    }
+    return 0;
+}
